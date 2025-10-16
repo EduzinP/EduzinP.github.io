@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulário</title>
+    <link rel="stylesheet" href="./estilização formulário.css">
+    <link rel="JavaScript" href="../JavaDoformulario.js">
+</head>
+
+<body>
+    <div class="formulario">
+        <form>
+            <input type="text" pattern="[A-Za-zÀ-ÿ\s]+" title="Digite apenas letras" id="1nome" name="1nome"
+                placeholder="Nome" required><br><br>
+            <input type="text" pattern="[A-Za-zÀ-ÿ\s]+" title="Digite apenas letras" id="2nome" name="2nome"
+                placeholder="Sobrenome" required><br><br>
+            <input type="text" id="3nome" name="3nome" placeholder="Nome de Usuário" required><br><br>
+            <input type="email" pattern="[^@]+@[^@]+\.[^@]+" title="Por favor, insira um email válido" id="correio"
+                name="correio" placeholder="Email" required><br><br>
+            <input type="password" id="1S" name="1S" placeholder="Senha" required><br><br>
+            <input type="password" id="2S" name="2S" placeholder="Confirmação de Senha" required><br><br>
+            <input type="checkbox" id="caixinha" name="caixinha" placeholder="Termos" required>
+            <label for="caixinha">Eu concordo com os <u><strong>Termos</strong></u></label> <br> <br>
+            <input type="submit" value="REGISTRAR" required>
+        </form>
+</body>
+
+</html>
